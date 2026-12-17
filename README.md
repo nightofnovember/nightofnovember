@@ -2,7 +2,7 @@
  <img width="700" height="250" alt="806c8f0c6e836c6e528d5a065a5606e1" src="https://github.com/user-attachments/assets/c86404bd-544d-4922-bdc5-c5a92f11d52b" />
 
 
-✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡ 
+✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°
 
 
  <a href="https://emoji.gg/emoji/17166-stitchguitar"><img src="https://cdn3.emoji.gg/emojis/17166-stitchguitar.gif" width="64px" height="64px" alt="stitchGuitar">
