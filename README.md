@@ -20,7 +20,7 @@ taken by JJ, who's an adorable dork. Feel free to sign my linked atabook as well
 
 
 ## [![PrincessCadanceMLP](https://cdn3.emoji.gg/emojis/73679-princesscadancemlp.gif)](https://emoji.gg/emoji/73679-princesscadancemlp)✮ ⋆ ˚｡𖦹 ⋆｡°✩ Pony Town Stuff ✮ ⋆ ˚｡𖦹 ⋆｡°✩<a href="https://emoji.g<img width="1026" height="422" alt="image" src="https://github.com/user-attachments/assets/66dd1c3e-94e1-4980-8f31-32c690573176" />
-g/emoji/28954-rainbowdash"><img src="https://cdn3.emoji.gg/emojis/28954-rainbowdash.gif" width="64px" height="64px" alt="RainbowDash"></a>
+g/emoji/28954-rainbowdash"><img src="https://cdn3.emoji.gg/emojis/28954-rainbowdash.gif" width="64px" height="64px" 
 
 
 ✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡ 
