@@ -24,6 +24,7 @@ taken by JJ, who's an adorable dork. Feel free to sign my linked atabook as well
 
 
 ✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°
+
 ☾── .✦ General: I'll hide/block freely, though I prefer to avoid doing so unless I have a reason. I don't mind rp but NO erp. I'm not a huge fan of crowds/parties and I'm not the best at initiating conversation and I tend to be AFK quite a bit but my whispers are always open! C+H only if we're close or friends please. Please don't whisper me to ask me to use my supporter to increase your island limit, if you do so, it'll result in being hidden/blocked!
 
 ☾── .✦ Main Skins (in order of most commonly used to least): Yae Miko (Genshin Impact), V (Murder Drones), Vaggie (Hazbin Hotel)  
