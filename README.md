@@ -1,5 +1,5 @@
 ## <a href="https://emoji.gg/emoji/1241-pumpkincat"><img src="https://cdn3.emoji.gg/emojis/1241-pumpkincat.gif" width="64px" height="64px" alt="PumpkinCat"></a>✮ ⋆ ˚｡𖦹 ⋆｡°✩ 𝕍-𝕊𝕙𝕖/ℍ𝕖𝕣-𝟚𝟛-𝕊𝕔𝕠𝕣𝕡𝕚𝕠 ✮ ⋆ ˚｡𖦹 ⋆｡°✩<a href="https://emoji.gg/emoji/7711-pumpkincat2"><img src="https://cdn3.emoji.gg/emojis/7711-pumpkincat2.gif" width="64px" height="64px" alt="PumpkinCat2"></a>
- <img width="650" height="250" alt="806c8f0c6e836c6e528d5a065a5606e1" src="https://github.com/user-attachments/assets/c86404bd-544d-4922-bdc5-c5a92f11d52b" />
+ <img width="700" height="250" alt="806c8f0c6e836c6e528d5a065a5606e1" src="https://github.com/user-attachments/assets/c86404bd-544d-4922-bdc5-c5a92f11d52b" />
 
 
 ✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡ 
