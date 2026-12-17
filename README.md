@@ -16,15 +16,14 @@ taken by JJ, who's an adorable dork. Feel free to sign my linked atabook as well
 
    <a href="https://emoji.gg/emoji/5487-yaesphere"><img src="https://cdn3.emoji.gg/emojis/5487-yaesphere.gif" width="64px" height="64px" alt="YaeSphere"></a>                                    
 
-✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡ 
+✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡° 
 
 
 ## [![PrincessCadanceMLP](https://cdn3.emoji.gg/emojis/73679-princesscadancemlp.gif)](https://emoji.gg/emoji/73679-princesscadancemlp)✮ ⋆ ˚｡𖦹 ⋆｡°✩ Pony Town Stuff ✮ ⋆ ˚｡𖦹 ⋆｡°✩
 <img width="1026" height="422" alt="image" src="https://github.com/user-attachments/assets/0fa13868-f14c-4d53-a8a9-7809cbf647a0" />
 
 
-✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡ 
-
+✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩✮ ⋆ ˚｡𖦹 ⋆｡°✩ ✮ ⋆ ˚｡𖦹 ⋆｡°
 ☾── .✦ General: I'll hide/block freely, though I prefer to avoid doing so unless I have a reason. I don't mind rp but NO erp. I'm not a huge fan of crowds/parties and I'm not the best at initiating conversation and I tend to be AFK quite a bit but my whispers are always open! C+H only if we're close or friends please. Please don't whisper me to ask me to use my supporter to increase your island limit, if you do so, it'll result in being hidden/blocked!
 
 ☾── .✦ Main Skins (in order of most commonly used to least): Yae Miko (Genshin Impact), V (Murder Drones), Vaggie (Hazbin Hotel)  
